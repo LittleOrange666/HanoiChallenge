@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tower of Hanoi Challenge</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <style>
+        .modes {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+            margin-top: 30px;
+        }
+        .mode-btn {
+            padding: 15px 30px;
+            font-size: 1.2em;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            width: 200px;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+        .mode-btn:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Tower of Hanoi Challenge</h1>
+        <div class="modes">
+            <a href="/easy" class="mode-btn">Easy Mode</a>
+            <a href="/medium" class="mode-btn">Medium Mode</a>
+            <a href="/hard" class="mode-btn">Hard Mode</a>
+            <a href="/custom" class="mode-btn">Custom Mode</a>
+        </div>
+    </div>
+</body>
+</html>

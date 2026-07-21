@@ -1,0 +1,7 @@
+services:
+  hanoi_challenge:
+    build: .
+    ports:
+      - "19470:8000"
+    restart: unless-stopped
+    # Optional environment variables can be added here if needed in the future
